@@ -1,0 +1,5 @@
+<app-navbar></app-navbar>
+<router-outlet></router-outlet>
+<h1 class="bg-warning m-3 p-3"> {{isLoggedIn()? 'You are logged in':'You are logged out'}}</h1>
+<button class="btn btn-primary m-3" (click)="toggleLogin()"> {{isLoggedIn()? 'Logout':'Login'}} </button>
+
